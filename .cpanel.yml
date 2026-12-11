@@ -1,0 +1,6 @@
+---
+# Pivot — déploiement de galsenapi.lassanasiby.com
+# À placer à la racine du dépôt Git, puis commit + push.
+deployment:
+  tasks:
+    - /bin/bash /home/mivo8940/repositories/galsenapi/deploy/cpanel_deploy.sh
