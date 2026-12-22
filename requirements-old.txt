@@ -27,7 +27,7 @@ requests==2.28.2
 setuptools==84.1.0
 simplejson==3.19.3
 soupsieve==4.0
-sqlparse==0.5.4
+sqlparse==0.6.1
 typing_extensions==4.12.2
 tzdata==2024.1
 uritemplate==4.1.1
